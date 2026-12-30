@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>No_Negative_Quantity_Or_Price</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR( Quantity__c &lt;=0, Unit_Price__c &lt;=0 )</errorConditionFormula>
+    <errorMessage>&quot;Quantity must be greater than 0 and Unit Price cannot be negative.&quot;</errorMessage>
+</ValidationRule>
